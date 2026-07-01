@@ -1,0 +1,58 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/workspace/ros2_ws/install/hydra_ros/include/**",
+        "/workspace/ros2_ws/install/hydra/include/**",
+        "/workspace/ros2_ws/install/hydra_visualizer/include/**",
+        "/workspace/ros2_ws/install/kimera_pgmo_rviz/include/**",
+        "/workspace/ros2_ws/install/kimera_pgmo_ros/include/**",
+        "/workspace/ros2_ws/install/semantic_inference_ros/include/**",
+        "/workspace/ros2_ws/install/semantic_inference_msgs/include/**",
+        "/workspace/ros2_ws/install/pose_graph_tools_ros/include/**",
+        "/workspace/ros2_ws/install/pose_graph_tools_msgs/include/**",
+        "/workspace/ros2_ws/install/kimera_pgmo_msgs/include/**",
+        "/workspace/ros2_ws/install/image_geometry/include/**",
+        "/workspace/ros2_ws/install/ianvs/include/**",
+        "/workspace/ros2_ws/install/hydra_msgs/include/**",
+        "/workspace/ros2_ws/install/cv_bridge/include/**",
+        "/workspace/ros2_ws/install/config_utilities_ros/include/**",
+        "/workspace/ros2_ws/install/config_utilities_msgs/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/workspace/ros2_ws/src/config_utilities/config_utilities/include/**",
+        "/workspace/ros2_ws/src/config_utilities/config_utilities_ros/include/**",
+        "/workspace/ros2_ws/src/hydra/include/**",
+        "/workspace/ros2_ws/src/hydra_ros/hydra_ros/include/**",
+        "/workspace/ros2_ws/src/hydra_ros/hydra_visualizer/include/**",
+        "/workspace/ros2_ws/src/ianvs/ianvs/include/**",
+        "/workspace/ros2_ws/src/khronos/khronos/include/**",
+        "/workspace/ros2_ws/src/khronos/khronos_eval/include/**",
+        "/workspace/ros2_ws/src/khronos/khronos_ros/include/**",
+        "/workspace/ros2_ws/src/kimera_pgmo/kimera_pgmo/include/**",
+        "/workspace/ros2_ws/src/kimera_pgmo/kimera_pgmo_ros/include/**",
+        "/workspace/ros2_ws/src/kimera_pgmo/kimera_pgmo_rviz/include/**",
+        "/workspace/ros2_ws/src/kimera_rpgo/include/**",
+        "/workspace/ros2_ws/src/pose_graph_tools/pose_graph_tools/include/**",
+        "/workspace/ros2_ws/src/pose_graph_tools/pose_graph_tools_ros/include/**",
+        "/workspace/ros2_ws/src/semantic_inference/semantic_inference/include/**",
+        "/workspace/ros2_ws/src/semantic_inference/semantic_inference_ros/include/**",
+        "/workspace/ros2_ws/src/small_gicp/include/**",
+        "/workspace/ros2_ws/src/spark_dsg/include/**",
+        "/workspace/ros2_ws/src/spatial_hash/include/**",
+        "/workspace/ros2_ws/src/vision_opencv/cv_bridge/include/**",
+        "/workspace/ros2_ws/src/vision_opencv/image_geometry/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

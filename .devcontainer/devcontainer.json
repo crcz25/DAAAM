@@ -1,0 +1,33 @@
+{
+  "name": "DAAAM CUDA Dev",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "daaam-dev",
+  "workspaceFolder": "/workspace/ros2_ws/src/daaam",
+  "shutdownAction": "stopCompose",
+  "overrideCommand": false,
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-vscode.cpptools",
+        "ms-azuretools.vscode-docker",
+        "ms-iot.vscode-ros"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/opt/venv/bin/python",
+        "python.terminal.activateEnvironment": true,
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "remoteEnv": {
+    "PATH": "/opt/venv/bin:${containerEnv:PATH}",
+    "VIRTUAL_ENV": "/opt/venv",
+    "PYTHONPATH": "/workspace/ros2_ws/src/daaam/src",
+    "DAAAM_DATA_DIR": "/workspace/ros2_ws/src/daaam/data",
+    "CODA_ROOT_DIR": "/workspace/ros2_ws/src/daaam/data/coda"
+  },
+  "features": {}
+}

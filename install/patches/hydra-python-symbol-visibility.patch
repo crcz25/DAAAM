@@ -1,0 +1,16 @@
+diff --git a/python/CMakeLists.txt b/python/CMakeLists.txt
+index 7f18b14..96de2f8 100644
+--- a/python/CMakeLists.txt
++++ b/python/CMakeLists.txt
+@@ -28,5 +28,11 @@ pybind11_add_module(
+   bindings/src/python_sensors.cpp
+ )
++# Hydra registers configurable types through inline static variables in public
++# headers. Keep those symbols visible so the dynamic linker coalesces the copies
++# emitted by libhydra and this Python module instead of registering each type
++# twice when hydra_python is imported.
++set_target_properties(_hydra_bindings PROPERTIES CXX_VISIBILITY_PRESET default)
++
+ target_link_libraries(_hydra_bindings PRIVATE hydra::hydra)
+ target_compile_options(_hydra_bindings PRIVATE -Wno-maybe-uninitialized)
+ target_include_directories(

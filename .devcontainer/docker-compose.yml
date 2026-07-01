@@ -1,0 +1,51 @@
+services:
+  daaam-dev:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+      args:
+        USER_UID: ${LOCAL_UID:-1000}
+        USER_GID: ${LOCAL_GID:-1000}
+        COLCON_PARALLEL_WORKERS: ${COLCON_PARALLEL_WORKERS:-6}
+    image: daaam-dev:cuda12.9.2
+    container_name: daaam-dev
+    init: true
+    tty: true
+    stdin_open: true
+    working_dir: /workspace/ros2_ws/src/daaam
+    gpus: all
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    environment:
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: all
+      ROS_DISTRO: jazzy
+      DAAAM_DATA_DIR: /workspace/ros2_ws/src/daaam/data
+      CODA_ROOT_DIR: /workspace/ros2_ws/src/daaam/data/coda
+      PYTHONPATH: /workspace/ros2_ws/src/daaam/src
+      PYTHONUNBUFFERED: "1"
+      DISPLAY: ${DISPLAY}
+      QT_X11_NO_MITSHM: "1"
+      XAUTHORITY: /home/vscode/.Xauthority
+    volumes:
+      - ..:/workspace/ros2_ws/src/daaam:cached
+      - ${DAAAM_HOST_DATA_DIR:-../data}:/workspace/ros2_ws/src/daaam/data:cached
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ${HOME}/.Xauthority:/home/vscode/.Xauthority:ro
+      - daaam-vscode-extensions:/home/vscode/.vscode-server/extensions
+      - daaam-hf-cache:/home/vscode/.cache/huggingface
+      - daaam-torch-cache:/home/vscode/.cache/torch
+      - daaam-pip-cache:/home/vscode/.cache/pip
+    shm_size: "16gb"
+    ipc: host
+
+volumes:
+  daaam-vscode-extensions:
+  daaam-hf-cache:
+  daaam-torch-cache:
+  daaam-pip-cache:

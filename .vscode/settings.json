@@ -1,0 +1,41 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/workspace/ros2_ws/install/hydra_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/spark_dsg/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/semantic_inference_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/semantic_inference_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/pose_graph_tools_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/build/opencv_tests",
+        "/workspace/ros2_ws/install/opencv_tests/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/kimera_pgmo_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/image_geometry/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/ianvs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/daaam_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/hydra_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/cv_bridge/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/config_utilities_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/config_utilities_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/src/daaam/src"
+    ],
+    "python.analysis.extraPaths": [
+        "/workspace/ros2_ws/install/hydra_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/spark_dsg/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/semantic_inference_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/semantic_inference_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/pose_graph_tools_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/build/opencv_tests",
+        "/workspace/ros2_ws/install/opencv_tests/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/kimera_pgmo_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/image_geometry/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/ianvs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/daaam_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/hydra_msgs/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/cv_bridge/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/config_utilities_ros/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/install/config_utilities_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages",
+        "/workspace/ros2_ws/src/daaam/src"
+    ],
+    "ROS2.distro": "jazzy"
+}

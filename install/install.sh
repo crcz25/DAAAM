@@ -33,6 +33,7 @@ sudo apt-get install -y --no-install-recommends \
 echo "--- [2/5] Importing repos (vcs) ---"
 cd "$WS_SRC"
 vcs import . < "$SCRIPT_DIR/packages.yaml" --workers 1 --skip-existing
+bash "$SCRIPT_DIR/apply_hydra_patch.sh" "$WS_SRC/hydra"
 
 # --- 3. Rosdep ---
 echo "--- [3/5] Rosdep ---"
@@ -63,6 +64,7 @@ colcon build --continue-on-error
 # --- 5. Python package ---
 echo "--- [5/5] pip install ---"
 pip install -r "$WS_SRC/daaam/requirements.txt"
+pip install -e "$WS_SRC/hydra"
 pip install -e "$WS_SRC/spark_dsg"
 pip install -e "$WS_SRC/daaam"
 
